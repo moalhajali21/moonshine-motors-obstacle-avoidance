@@ -8,7 +8,7 @@ First-semester prototype code for the autonomous racing robot's Obstacle Avoidan
 ## Files
 - **`camera_detector.py`** — OpenCV HSV color-segmentation pipeline, live calibration trackbars (`vision_config.json`), monocular distance estimation, white lane-divider tracking, and steering decision logic.
 - **`sensor_fusion_demo.py`** — Multi-threaded sensor fusion and HUD script combining the Arducam 8MP USB camera with the TOF400C (VL53L1X) laser ToF sensor and 3.3V HC-SR04P ultrasonic sensor, plus optional CSV logging.
-- **`vision_config.json`** — Saved HSV thresholds, ROI crop, and calibrated camera focal length.
+
 
 ## Hardware Used
 - Raspberry Pi 400 (bench) / Raspberry Pi 4B (robot)
